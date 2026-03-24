@@ -9,6 +9,7 @@ body {
 img {
     max-width: 20rem;
     object-fit: cover;
+    margin: 0 auto;
 }
 
 h1 {
